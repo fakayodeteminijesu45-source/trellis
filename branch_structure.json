@@ -1,0 +1,18 @@
+{
+  "default_branch": "master",
+  "branches": [
+    "feat/issue-472-no-native-scval-encoding-exists-for-the-cli-s",
+    "master",
+    "origin"
+  ],
+  "parent": {
+    "feat/issue-472-no-native-scval-encoding-exists-for-the-cli-s": "master",
+    "master": null,
+    "origin": "master"
+  },
+  "order": [
+    "master",
+    "feat/issue-472-no-native-scval-encoding-exists-for-the-cli-s",
+    "origin"
+  ]
+}
